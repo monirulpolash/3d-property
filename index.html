@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Property</title>
+<style>
+  html,body{margin:0;background:#0e0c09}
+  #track{position:relative;height:820vh}
+  #stage{position:sticky;top:0;width:100%;height:100vh;overflow:hidden;background:#0e0c09}
+</style>
+</head>
+<body>
+<div id="track"><div id="stage"></div></div>
+<script type="module">
+  import { createWalkthrough } from './scene.js';
+  createWalkthrough(document.getElementById('stage'), {
+    scrollTarget: document.getElementById('track'),
+    scrollDriven: true,
+    models: false,
+    threeUrl: 'https://unpkg.com/three@0.160.0/build/three.module.js'
+  }).catch((e) => console.error(e));
+</script>
+</body>
+</html>
