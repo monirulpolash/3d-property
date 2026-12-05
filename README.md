@@ -9,7 +9,7 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-No build step. `scene.js` mounts into any element with `createWalkthrough(container, options)`; see `index.html`. three.js (`three.module.js`) is included.
+No build step. `scene.js` mounts into any element with `createWalkthrough(container, options)`; see `index.html`. three.js r160 is loaded from unpkg (pinned version).
 
 ## License
 
